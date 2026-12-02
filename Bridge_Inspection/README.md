@@ -23,6 +23,8 @@ mission progress and tracking error and provides a PDF report export.
 | [flight.lua](flight.lua) | Lua flight script |
 | [dashboard_simulation_connectivity.py](dashboard_simulation_connectivity.py) | Python dashboard entry point |
 
+[View the sample mission report and flight data](example_results/)
+
 To inspect the scene, download the `.ttt` file and open it in CoppeliaSim
 using **File → Open Scene**. Running the full dashboard from source also
 requires the `windbridge` package and web assets from the original build.
