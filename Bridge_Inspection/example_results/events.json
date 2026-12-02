@@ -1,0 +1,229 @@
+[
+  {
+    "time": 0.0,
+    "event": "start",
+    "mode": "wind",
+    "selected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "speed": 4.0,
+    "angle": 0.0
+  },
+  {
+    "time": 3.200000000000002,
+    "event": "hold"
+  },
+  {
+    "time": 3.440000000000002,
+    "event": "settings",
+    "selected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "speed": 4.0,
+    "angle": 30.0
+  },
+  {
+    "time": 5.560000000000004,
+    "event": "resume"
+  },
+  {
+    "time": 9.399999999999975,
+    "event": "planning",
+    "target": 1,
+    "speed": 4.0,
+    "angle": 30.0
+  },
+  {
+    "time": 9.439999999999975,
+    "event": "route_ready",
+    "target": 1,
+    "points": 2,
+    "planning_seconds": 0.0867502000182867
+  },
+  {
+    "time": 18.279999999999788,
+    "event": "observe",
+    "target": 1
+  },
+  {
+    "time": 21.279999999999724,
+    "event": "inspection_complete",
+    "target": 1,
+    "error": 0.022569269478848752,
+    "speed": 0.008673213588234809,
+    "aim_deg": 0.5132783759612778,
+    "dwell": 3.0000000000000018
+  },
+  {
+    "time": 21.279999999999724,
+    "event": "planning",
+    "target": 2,
+    "speed": 4.0,
+    "angle": 30.0
+  },
+  {
+    "time": 21.39999999999972,
+    "event": "route_ready",
+    "target": 2,
+    "points": 4,
+    "planning_seconds": 0.8595268999924883
+  },
+  {
+    "time": 34.55999999999944,
+    "event": "observe",
+    "target": 2
+  },
+  {
+    "time": 37.55999999999938,
+    "event": "inspection_complete",
+    "target": 2,
+    "error": 0.011830692719639194,
+    "speed": 0.023253358674985587,
+    "aim_deg": 0.4899809465003213,
+    "dwell": 3.0000000000000018
+  },
+  {
+    "time": 37.55999999999938,
+    "event": "planning",
+    "target": 3,
+    "speed": 4.0,
+    "angle": 30.0
+  },
+  {
+    "time": 37.639999999999375,
+    "event": "route_ready",
+    "target": 3,
+    "points": 4,
+    "planning_seconds": 0.6385256000212394
+  },
+  {
+    "time": 50.4399999999991,
+    "event": "observe",
+    "target": 3
+  },
+  {
+    "time": 53.43999999999904,
+    "event": "inspection_complete",
+    "target": 3,
+    "error": 0.013275160471247337,
+    "speed": 0.013227746198974733,
+    "aim_deg": 0.7092326918852196,
+    "dwell": 3.0000000000000018
+  },
+  {
+    "time": 53.43999999999904,
+    "event": "planning",
+    "target": 4,
+    "speed": 4.0,
+    "angle": 30.0
+  },
+  {
+    "time": 53.43999999999904,
+    "event": "route_ready",
+    "target": 4,
+    "points": 4,
+    "planning_seconds": 0.215091999998549
+  },
+  {
+    "time": 66.59999999999921,
+    "event": "observe",
+    "target": 4
+  },
+  {
+    "time": 69.79999999999971,
+    "event": "inspection_complete",
+    "target": 4,
+    "error": 0.010401496033651808,
+    "speed": 0.003422176954041168,
+    "aim_deg": 0.10401633778986616,
+    "dwell": 3.0000000000000018
+  },
+  {
+    "time": 69.79999999999971,
+    "event": "planning",
+    "target": 5,
+    "speed": 4.0,
+    "angle": 30.0
+  },
+  {
+    "time": 70.03999999999975,
+    "event": "route_ready",
+    "target": 5,
+    "points": 3,
+    "planning_seconds": 2.1526341999997385
+  },
+  {
+    "time": 81.60000000000156,
+    "event": "observe",
+    "target": 5
+  },
+  {
+    "time": 88.40000000000262,
+    "event": "inspection_complete",
+    "target": 5,
+    "error": 0.15493286738772644,
+    "speed": 0.16075198786782424,
+    "aim_deg": 8.202242532662586,
+    "dwell": 3.0000000000000018
+  },
+  {
+    "time": 88.40000000000262,
+    "event": "planning",
+    "target": 6,
+    "speed": 4.0,
+    "angle": 30.0
+  },
+  {
+    "time": 88.60000000000265,
+    "event": "route_ready",
+    "target": 6,
+    "points": 3,
+    "planning_seconds": 0.8379272999882232
+  },
+  {
+    "time": 100.20000000000447,
+    "event": "observe",
+    "target": 6
+  },
+  {
+    "time": 103.20000000000493,
+    "event": "inspection_complete",
+    "target": 6,
+    "error": 0.05865799414841566,
+    "speed": 0.018015393533437434,
+    "aim_deg": 0.30421868260577833,
+    "dwell": 3.0000000000000018
+  },
+  {
+    "time": 103.20000000000493,
+    "event": "planning",
+    "target": 0,
+    "speed": 4.0,
+    "angle": 30.0
+  },
+  {
+    "time": 103.28000000000495,
+    "event": "route_ready",
+    "target": 0,
+    "points": 3,
+    "planning_seconds": 1.2000002000131644
+  },
+  {
+    "time": 120.40000000000762,
+    "event": "landing"
+  },
+  {
+    "time": 129.64000000000848,
+    "event": "complete"
+  }
+]

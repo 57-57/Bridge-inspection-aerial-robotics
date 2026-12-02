@@ -1,0 +1,51 @@
+{
+  "name": "localhost_20261024_190845",
+  "planner": "wind",
+  "started_at": "2026-10-24T19:08:45+05:30",
+  "model": {
+    "mass_kg": 1.5,
+    "physics_step_s": 0.04,
+    "radius_m": 0.58,
+    "planning_margin_m": 0.3,
+    "max_speed_mps": 1.6,
+    "max_accel_mps2": 1.0
+  },
+  "wind_speed_setting_mps": 4.0,
+  "wind_direction_toward_deg": 30.0,
+  "selected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "completed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "failed_points": [],
+  "outcome": "complete",
+  "failure_reason": "",
+  "mission_time_s": 129.68000000000848,
+  "distance_m": 79.33850603623347,
+  "tracking_rmse_m": 0.07329369790495009,
+  "tracking_max_m": 0.3233114830630334,
+  "minimum_structure_clearance_m": 0.6943287844536216,
+  "disturbance_load_integral_N2s": 97.61689882877337,
+  "control_effort_N2s": 196.88743831254234,
+  "thrust_deviation_integral_N2s": 11.504568618620828,
+  "planning_wall_seconds": 5.9904564000316896,
+  "wall_seconds": 298.1811711000046,
+  "samples": 3242,
+  "inspection_criteria": {
+    "position_m": 0.32,
+    "speed_mps": 0.18,
+    "aim_deg": 25.0,
+    "continuous_dwell_s": 3.0
+  }
+}
